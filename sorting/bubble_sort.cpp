@@ -27,7 +27,9 @@ using namespace std;
             cout << arr[k] << " ";
         }
         cout << endl;
-     
+        cout << "your entered array after " << i << "iretration ";
+        for(k=0;k<n;k++){
+            cout << arr[k] << " ";
     }   
     
     cout << "final sorted array:";
